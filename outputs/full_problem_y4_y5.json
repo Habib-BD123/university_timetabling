@@ -1,0 +1,1895 @@
+{
+  "name": "3. كامل (سنة 4 و 5 - كل الاختصاصات)",
+  "description": "الجدول الكامل المطلوب للسنتين الرابعة والخامسة (24 مقرراً، 72 جلسة).",
+  "rooms": [
+    {
+      "id": "AMP1",
+      "name": "المدرج الأول",
+      "room_type": "AMPHITHEATER",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "id": "AMP2",
+      "name": "المدرج الثاني",
+      "room_type": "AMPHITHEATER",
+      "availability": {
+        "0": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "3": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "id": "AMP3",
+      "name": "المدرج الثالث",
+      "room_type": "AMPHITHEATER",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "1": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "4": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "id": "AMP4",
+      "name": "المدرج الرابع",
+      "room_type": "AMPHITHEATER",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "2": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "id": "AMP5",
+      "name": "المدرج الخامس",
+      "room_type": "AMPHITHEATER",
+      "availability": {
+        "0": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "3": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "id": "LAB1",
+      "name": "المخبر 1 (ذكاء)",
+      "room_type": "LAB",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    },
+    {
+      "id": "LAB2",
+      "name": "المخبر 2 (ذكاء)",
+      "room_type": "LAB",
+      "availability": {
+        "0": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "3": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "id": "LAB3",
+      "name": "المخبر 3 (برمجيات)",
+      "room_type": "LAB",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "id": "LAB4",
+      "name": "المخبر 4 (برمجيات)",
+      "room_type": "LAB",
+      "availability": {
+        "0": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "4": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "id": "LAB5",
+      "name": "المخبر 5 (شبكات)",
+      "room_type": "LAB",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "1": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "id": "LAB6",
+      "name": "المخبر 6 (شبكات)",
+      "room_type": "LAB",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "2": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    },
+    {
+      "id": "LAB7",
+      "name": "المخبر 7 (عام)",
+      "room_type": "LAB",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    }
+  ],
+  "instructors": [
+    {
+      "id": "DR_BASSEL",
+      "name": "د. باسل",
+      "role": "دكتور",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "2": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "soft_preferences": {
+        "prefer_morning": true,
+        "note": "يفضل التدريس في الفترة الصباحية"
+      }
+    },
+    {
+      "id": "DR_KHALED",
+      "name": "د. خالد",
+      "role": "دكتور",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "soft_preferences": {
+        "unavailable_days": [
+          3
+        ],
+        "prefer_morning": true
+      }
+    },
+    {
+      "id": "DR_SAMER",
+      "name": "د. سامر",
+      "role": "دكتور",
+      "availability": {
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "soft_preferences": {
+        "prefer_single_day": true
+      }
+    },
+    {
+      "id": "DR_RANA",
+      "name": "د. رنا",
+      "role": "دكتور",
+      "availability": {
+        "0": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "soft_preferences": {
+        "avoid_late_hours": true
+      }
+    },
+    {
+      "id": "DR_TARIQ",
+      "name": "د. طارق",
+      "role": "دكتور",
+      "availability": {
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "DR_MAHA",
+      "name": "د. مها",
+      "role": "دكتور",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "DR_WAEL",
+      "name": "د. وائل",
+      "role": "دكتور",
+      "availability": {
+        "1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "DR_HANI",
+      "name": "د. هاني",
+      "role": "دكتور",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "DR_LINA",
+      "name": "د. لينا",
+      "role": "دكتور",
+      "availability": {
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "DR_OMAR_D",
+      "name": "د. عمار",
+      "role": "دكتور",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "DR_NABIL",
+      "name": "د. نبيل",
+      "role": "دكتور",
+      "availability": {
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "DR_GHADA",
+      "name": "د. غادة",
+      "role": "دكتور",
+      "availability": {
+        "0": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "ENG_OMAR",
+      "name": "م. عمر",
+      "role": "مهندس",
+      "availability": {
+        "1": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "3": [
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "soft_preferences": {
+        "preferred_days": [
+          1
+        ],
+        "note": "يفضل يوم الاثنين"
+      }
+    },
+    {
+      "id": "ENG_NOOR",
+      "name": "م. نور",
+      "role": "مهندس",
+      "availability": {
+        "0": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      "soft_preferences": {
+        "note": "لا تستطيع الحضور قبل 10:30 يوم الأحد"
+      }
+    },
+    {
+      "id": "ENG_ALI",
+      "name": "م. علي",
+      "role": "مهندس",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "ENG_SARA",
+      "name": "م. سارة",
+      "role": "مهندس",
+      "availability": {
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "ENG_KAREEM",
+      "name": "م. كريم",
+      "role": "مهندس",
+      "availability": {
+        "0": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "ENG_DANA",
+      "name": "م. دانا",
+      "role": "مهندس",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "ENG_ZAIN",
+      "name": "م. زين",
+      "role": "مهندس",
+      "availability": {
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "3": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "ENG_MAYA",
+      "name": "م. مايا",
+      "role": "مهندس",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "ENG_YOUSSEF",
+      "name": "م. يوسف",
+      "role": "مهندس",
+      "availability": {
+        "1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "ENG_REEM",
+      "name": "م. ريم",
+      "role": "مهندس",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "3": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "ENG_HASAN",
+      "name": "م. حسن",
+      "role": "مهندس",
+      "availability": {
+        "0": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "ENG_HAYA",
+      "name": "م. هيا",
+      "role": "مهندس",
+      "availability": {
+        "1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "ENG_RAMI",
+      "name": "م. رامي",
+      "role": "مهندس",
+      "availability": {
+        "0": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "1": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    },
+    {
+      "id": "ENG_JANA",
+      "name": "م. جنى",
+      "role": "مهندس",
+      "availability": {
+        "2": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "4": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "soft_preferences": {}
+    }
+  ],
+  "courses": [
+    {
+      "id": "Y4_AI_SEARCH",
+      "name": "خوارزميات البحث الذكية",
+      "year": 4,
+      "specialization": "AI",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_BASSEL",
+      "lab_instructor_ids": [
+        "ENG_OMAR",
+        "ENG_NOOR"
+      ]
+    },
+    {
+      "id": "Y4_AI_ML",
+      "name": "تعلم الآلة",
+      "year": 4,
+      "specialization": "AI",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_KHALED",
+      "lab_instructor_ids": [
+        "ENG_ALI"
+      ]
+    },
+    {
+      "id": "Y4_AI_NLP",
+      "name": "معالجة اللغات الطبيعية",
+      "year": 4,
+      "specialization": "AI",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_SAMER",
+      "lab_instructor_ids": [
+        "ENG_NOOR",
+        "ENG_SARA"
+      ]
+    },
+    {
+      "id": "Y4_AI_CV",
+      "name": "الرؤية الحاسوبية",
+      "year": 4,
+      "specialization": "AI",
+      "lecture_duration": 3,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_RANA",
+      "lab_instructor_ids": [
+        "ENG_OMAR",
+        "ENG_ALI"
+      ]
+    },
+    {
+      "id": "Y4_SE_REQ",
+      "name": "هندسة المتطلبات",
+      "year": 4,
+      "specialization": "SE",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_TARIQ",
+      "lab_instructor_ids": [
+        "ENG_KAREEM"
+      ]
+    },
+    {
+      "id": "Y4_SE_ARCH",
+      "name": "معمارية البرمجيات",
+      "year": 4,
+      "specialization": "SE",
+      "lecture_duration": 3,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_MAHA",
+      "lab_instructor_ids": [
+        "ENG_DANA"
+      ]
+    },
+    {
+      "id": "Y4_SE_TEST",
+      "name": "اختبار وضمان جودة البرمجيات",
+      "year": 4,
+      "specialization": "SE",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_WAEL",
+      "lab_instructor_ids": [
+        "ENG_ZAIN"
+      ]
+    },
+    {
+      "id": "Y4_SE_WEB",
+      "name": "تطبيقات الويب المتقدمة",
+      "year": 4,
+      "specialization": "SE",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_HANI",
+      "lab_instructor_ids": [
+        "ENG_MAYA"
+      ]
+    },
+    {
+      "id": "Y4_NET_SEC",
+      "name": "أمن الشبكات والمعلومات",
+      "year": 4,
+      "specialization": "NET",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_LINA",
+      "lab_instructor_ids": [
+        "ENG_YOUSSEF"
+      ]
+    },
+    {
+      "id": "Y4_NET_ROUT",
+      "name": "التوجيه والتبديل المتقدم",
+      "year": 4,
+      "specialization": "NET",
+      "lecture_duration": 3,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_OMAR_D",
+      "lab_instructor_ids": [
+        "ENG_REEM"
+      ]
+    },
+    {
+      "id": "Y4_NET_WIRE",
+      "name": "الشبكات اللاسلكية والنقالة",
+      "year": 4,
+      "specialization": "NET",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_NABIL",
+      "lab_instructor_ids": [
+        "ENG_HASAN"
+      ]
+    },
+    {
+      "id": "Y4_NET_DIST",
+      "name": "النظم الموزعة",
+      "year": 4,
+      "specialization": "NET",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_GHADA",
+      "lab_instructor_ids": [
+        "ENG_HAYA"
+      ]
+    },
+    {
+      "id": "Y5_AI_DL",
+      "name": "التعلم العميق",
+      "year": 5,
+      "specialization": "AI",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_BASSEL",
+      "lab_instructor_ids": [
+        "ENG_RAMI"
+      ]
+    },
+    {
+      "id": "Y5_AI_RL",
+      "name": "التعلم بالتعزيز",
+      "year": 5,
+      "specialization": "AI",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_KHALED",
+      "lab_instructor_ids": [
+        "ENG_JANA"
+      ]
+    },
+    {
+      "id": "Y5_AI_ROB",
+      "name": "الروبوتية الذكية",
+      "year": 5,
+      "specialization": "AI",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_SAMER",
+      "lab_instructor_ids": [
+        "ENG_SARA"
+      ]
+    },
+    {
+      "id": "Y5_AI_EXP",
+      "name": "النظم الخبيرة وهندسة المعرفة",
+      "year": 5,
+      "specialization": "AI",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_RANA",
+      "lab_instructor_ids": [
+        "ENG_KAREEM"
+      ]
+    },
+    {
+      "id": "Y5_SE_DEVOPS",
+      "name": "هندسة DevOps والحوسبة السحابية",
+      "year": 5,
+      "specialization": "SE",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_TARIQ",
+      "lab_instructor_ids": [
+        "ENG_DANA"
+      ]
+    },
+    {
+      "id": "Y5_SE_PM",
+      "name": "إدارة المشاريع البرمجية",
+      "year": 5,
+      "specialization": "SE",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_MAHA",
+      "lab_instructor_ids": [
+        "ENG_ZAIN"
+      ]
+    },
+    {
+      "id": "Y5_SE_UX",
+      "name": "هندسة واجهات المستخدم وتجربته",
+      "year": 5,
+      "specialization": "SE",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_WAEL",
+      "lab_instructor_ids": [
+        "ENG_MAYA"
+      ]
+    },
+    {
+      "id": "Y5_SE_BIG",
+      "name": "هندسة البيانات الضخمة",
+      "year": 5,
+      "specialization": "SE",
+      "lecture_duration": 3,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_HANI",
+      "lab_instructor_ids": [
+        "ENG_RAMI"
+      ]
+    },
+    {
+      "id": "Y5_NET_IOT",
+      "name": "إنترنت الأشياء والشبكات الحساسة",
+      "year": 5,
+      "specialization": "NET",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_LINA",
+      "lab_instructor_ids": [
+        "ENG_YOUSSEF"
+      ]
+    },
+    {
+      "id": "Y5_NET_CLOUD",
+      "name": "شبكات الحوسبة السحابية و SDN",
+      "year": 5,
+      "specialization": "NET",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_OMAR_D",
+      "lab_instructor_ids": [
+        "ENG_REEM"
+      ]
+    },
+    {
+      "id": "Y5_NET_FOREN",
+      "name": "التحقيق الجنائي الرقمي",
+      "year": 5,
+      "specialization": "NET",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_NABIL",
+      "lab_instructor_ids": [
+        "ENG_HASAN"
+      ]
+    },
+    {
+      "id": "Y5_NET_PERF",
+      "name": "تحليل أداء الشبكات",
+      "year": 5,
+      "specialization": "NET",
+      "lecture_duration": 2,
+      "practical_duration": 2,
+      "num_practical_sections": 2,
+      "lecturer_id": "DR_GHADA",
+      "lab_instructor_ids": [
+        "ENG_HAYA",
+        "ENG_JANA"
+      ]
+    }
+  ]
+}

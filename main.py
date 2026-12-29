@@ -1,70 +1,53 @@
-"""
-main.py — نقطة التشغيل والتكامل بين وحدات المهندسين الخمسة
-"""
-
+"""تشغيل حالات الاختبار، طباعة مقارنة الأداء، وتصدير الجداول إلى HTML."""
+import json
 from pathlib import Path
-from typing import List, Tuple
 
-from constraints import audit_schedule
-from search_algorithms import BacktrackingDFSSolver, SearchResult, StandardDFSSolver
-from test_cases import (
-    get_graduated_test_cases,
-    load_problem_from_json,
-    save_problem_to_json,
-)
-from visualizer import (
-    export_schedule_to_html,
-    print_benchmark_summary,
-    print_schedule_by_batch,
-)
+from problem import DAYS, build_domains, load_case, verify
+from solver import ALGORITHMS, solve
+
+STYLE = """body{font-family:Tahoma;margin:24px} table{border-collapse:collapse;width:100%}
+th,td{border:1px solid #ccc;padding:6px 10px;text-align:right} th{background:#eef}"""
+
+ALGO_LABELS = {"DFS بالنسخ": "DFS-Copy", "Backtracking": "Backtracking", "Backtracking+MRV": "BT+MRV"}
+RESULT_LABELS = {"حل": "Solved", "مستحيل": "Impossible", "انتهت المهلة": "Timeout"}
 
 
-def main() -> None:
-    output_dir = Path("outputs")
-    output_dir.mkdir(exist_ok=True)
+def export_html(schedule, title, path):
+    """جدول لكل دفعة، مرتب حسب اليوم ثم الساعة."""
+    html = f"<html dir='rtl'><meta charset='utf-8'><style>{STYLE}</style><h1>{title}</h1>"
+    for batch in sorted({s.batch for s in schedule}):
+        html += f"<h2>الدفعة {batch}</h2><table><tr>"
+        html += "".join(f"<th>{h}</th>" for h in ["اليوم", "الوقت", "المقرر", "المدرس", "المكان"]) + "</tr>"
+        rows = [(slot, s) for s, slot in schedule.items() if s.batch == batch]
+        for (day, start, room), s in sorted(rows, key=lambda r: r[0]):
+            cells = [DAYS[day], f"{start}:30 - {start + s.hours}:30", s.name, s.teacher, room]
+            html += "<tr>" + "".join(f"<td>{c}</td>" for c in cells) + "</tr>"
+        html += "</table>"
+    path.write_text(html, encoding="utf-8")
 
-    test_cases = get_graduated_test_cases()
 
-    # 1. التحقق من آلية إدخال البيانات عبر JSON (تصدير الحالة الكاملة ثم إعادة تحميلها)
-    json_path = output_dir / "full_problem_y4_y5.json"
-    save_problem_to_json(test_cases[2], json_path)
-    reloaded_full_case = load_problem_from_json(json_path)
-    assert len(reloaded_full_case.sessions) == len(test_cases[2].sessions)
-    print(f"[✓] تم حفظ وإعادة تحميل معطيات المسألة الكاملة بنجاح عبر: {json_path}")
+def main():
+    here = Path(__file__).parent
+    data = json.loads((here / "data.json").read_text(encoding="utf-8"))
+    out = here / "outputs"
+    out.mkdir(exist_ok=True)
 
-    # 2. تهيئة الخوارزميات للمقارنة
-    solvers = [
-        StandardDFSSolver(timeout_sec=5.0),
-        BacktrackingDFSSolver(use_mrv=False, timeout_sec=10.0),
-        BacktrackingDFSSolver(use_mrv=True, timeout_sec=10.0),
-    ]
-
-    benchmark_rows: List[Tuple[SearchResult, bool]] = []
-    full_solution_assignments = None
-
-    # 3. تشغيل الخوارزميات على جميع حالات الاختبار المتدرجة الخمس
-    for case in test_cases:
-        for solver in solvers:
-            result = solver.solve(case)
-            audit_ok = True
-            if result.solved and result.assignments is not None:
-                audit_ok, errors = audit_schedule(case, result.assignments)
-                if not audit_ok:
-                    print(f"[!] خطأ تدقيق في {case.name}: {errors[:3]}")
-                # حفظ حل الحالة الكاملة (السنتين 4 و 5) لعرضه وتصديره
-                if case.name.startswith("3.") and "MRV" in result.algorithm_name:
-                    full_solution_assignments = result.assignments
-            benchmark_rows.append((result, audit_ok))
-
-    # 4. عرض جدول المقارنة والتحليل للأداء
-    print_benchmark_summary(benchmark_rows)
-
-    # 5. عرض الجدول الكامل الناتج للسنتين الرابعة والخامسة وتصديره كملف HTML
-    if full_solution_assignments is not None:
-        html_path = output_dir / "timetable_y4_y5.html"
-        export_schedule_to_html(test_cases[2], full_solution_assignments, html_path)
-        print(f"\n[✓] تم تصدير الجدول البصري الكامل إلى: {html_path}")
-        print_schedule_by_batch(test_cases[2], full_solution_assignments)
+    print(f"{'Case':<6}{'Sessions':<10}{'Algorithm':<16}{'Time(ms)':>10}{'Memory(KB)':>12}{'States':>8}{'DeadEnds':>10}  Result")
+    for number, case in enumerate(data["cases"], 1):
+        sessions, rooms, teachers = load_case(data, case)
+        domains = build_domains(sessions, rooms, teachers)
+        best = None
+        for algorithm in ALGORITHMS:
+            schedule, st = solve(domains, algorithm)
+            if schedule is not None:
+                errors = verify(schedule, sessions, rooms, teachers)
+                assert not errors, errors[:3]
+                best = schedule
+            print(f"{number:<6}{len(sessions):<10}{ALGO_LABELS[algorithm]:<16}{st['ms']:>10.1f}{st['kb']:>12.1f}"
+                  f"{st['states']:>8}{st['dead_ends']:>10}  {RESULT_LABELS[st['result']]}")
+        if best is not None:
+            export_html(best, case["title"], out / f"case{number}.html")
+    print("\nالجداول في المجلد outputs (افتحها بالمتصفح)")
 
 
 if __name__ == "__main__":
